@@ -87,7 +87,7 @@ npm run build   # schreibt index.html neu
 
 `index.html` ist das fertige Ergebnis und liegt bewusst mit im Repository, damit niemand etwas bauen muss.
 
-Ein neues Release entsteht von selbst, sobald ein Tag wie `v0.1.0` hochgeladen wird. Die Datei heißt dort immer `ads-intelligence.html`, damit der Download-Link gleich bleibt. Die Version steht in `package.json`.
+Für ein neues Release genügt auf GitHub ein Tag wie `v0.1.0`. GitHub testet, baut und hängt die Datei dann selbst an. Sie heißt immer `ads-intelligence.html`, damit der Download-Link gleich bleibt. Die Version steht in `package.json`.
 
 ## Lizenz
 

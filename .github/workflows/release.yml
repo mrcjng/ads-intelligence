@@ -20,12 +20,11 @@ jobs:
       - run: npm run build
       - run: git diff --exit-code index.html
       - run: cp index.html ads-intelligence.html
-      - name: Release anlegen
+      - name: Datei an das Release hängen, Release bei Bedarf anlegen
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release create "$GITHUB_REF_NAME" ads-intelligence.html \
+          gh release view "$GITHUB_REF_NAME" >/dev/null 2>&1 || gh release create "$GITHUB_REF_NAME" \
             --title "Ads Intelligence ${GITHUB_REF_NAME#v}" \
-            --notes "Die Datei **ads-intelligence.html** herunterladen und doppelt anklicken. Mehr ist nicht zu tun. Am besten läuft das Tool in Chrome oder Edge.
-
-          Zum Kennenlernen gibt es im Tool einen Musterbericht mit erfundenen Zahlen und eine Anleitung."
+            --notes "Die Datei **ads-intelligence.html** herunterladen und doppelt anklicken. Am besten läuft das Tool in Chrome oder Edge."
+          gh release upload "$GITHUB_REF_NAME" ads-intelligence.html --clobber
