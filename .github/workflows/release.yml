@@ -2,6 +2,8 @@ name: Release
 on:
   push:
     tags: ['v*']
+  # Von Hand gestartet: bestehendes Release der aktuellen Version aus main neu bauen
+  workflow_dispatch:
 permissions:
   contents: write
 jobs:
@@ -13,8 +15,11 @@ jobs:
         with:
           node-version: 22
           cache: npm
-      - name: Tag muss zur Version in package.json passen
-        run: test "$GITHUB_REF_NAME" = "v$(node -p "require('./package.json').version")"
+      - name: Version aus package.json lesen
+        run: echo "TAG=v$(node -p "require('./package.json').version")" >> "$GITHUB_ENV"
+      - name: Tag muss zur Version passen
+        if: github.event_name == 'push'
+        run: test "$GITHUB_REF_NAME" = "$TAG"
       - run: npm ci
       - run: npm test
       - run: npm run build
@@ -24,7 +29,12 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release view "$GITHUB_REF_NAME" >/dev/null 2>&1 || gh release create "$GITHUB_REF_NAME" \
-            --title "Ads Intelligence ${GITHUB_REF_NAME#v}" \
+          gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --target "$GITHUB_SHA" \
+            --title "Ads Intelligence ${TAG#v}" \
             --notes "Die Datei **ads-intelligence.html** herunterladen und doppelt anklicken. Am besten läuft das Tool in Chrome oder Edge."
-          gh release upload "$GITHUB_REF_NAME" ads-intelligence.html --clobber
+          gh release upload "$TAG" ads-intelligence.html --clobber
+      - name: Tag auf den gebauten Stand setzen
+        if: github.event_name == 'workflow_dispatch'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api --method PATCH "repos/$GITHUB_REPOSITORY/git/refs/tags/$TAG" -f sha="$GITHUB_SHA" -F force=true --silent

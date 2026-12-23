@@ -147,12 +147,16 @@ export const Anleitung = ({ base }) => (
             [
               'Vom eigenen Rechner',
               <>
-                Die{' '}
+                Auf{' '}
+                <a href="https://github.com/mrcjng/ads-intelligence/releases/latest" style="font-weight: 600; text-underline-offset: 4px">
+                  GitHub
+                </a>{' '}
+                die Datei{' '}
                 <a
                   href="https://github.com/mrcjng/ads-intelligence/releases/latest/download/ads-intelligence.html"
                   style="font-weight: 600; text-underline-offset: 4px"
                 >
-                  Datei ads-intelligence.html
+                  ads-intelligence.html
                 </a>{' '}
                 herunterladen und doppelt anklicken. Das geht auch ohne Internet.
               </>,
@@ -165,6 +169,21 @@ export const Anleitung = ({ base }) => (
             ],
           ]}
         />
+        <p style="margin: 20px 0 0; max-width: 48em; text-wrap: pretty">
+          Das Tool ist kostenlos und quelloffen. Auf{' '}
+          <a href="https://github.com/mrcjng/ads-intelligence" style="font-weight: 600; text-underline-offset: 4px">
+            GitHub
+          </a>{' '}
+          liegen der Quelltext, alle Versionen und{' '}
+          <a href="https://github.com/mrcjng/ads-intelligence/tree/main/beispiel" style="font-weight: 600; text-underline-offset: 4px">
+            Beispieldateien
+          </a>{' '}
+          mit erfundenen Zahlen, mit denen sich das Einlesen üben lässt. Dort ist auch Platz für{' '}
+          <a href="https://github.com/mrcjng/ads-intelligence/issues" style="font-weight: 600; text-underline-offset: 4px">
+            Fehler und Wünsche
+          </a>
+          .
+        </p>
         <div style={TWO}>
           <div>
             <h3 style={H3}>Projekt anlegen</h3>
