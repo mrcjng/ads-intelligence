@@ -1,0 +1,31 @@
+name: Release
+on:
+  push:
+    tags: ['v*']
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - name: Tag muss zur Version in package.json passen
+        run: test "$GITHUB_REF_NAME" = "v$(node -p "require('./package.json').version")"
+      - run: npm ci
+      - run: npm test
+      - run: npm run build
+      - run: git diff --exit-code index.html
+      - run: cp index.html ads-intelligence.html
+      - name: Release anlegen
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" ads-intelligence.html \
+            --title "Ads Intelligence ${GITHUB_REF_NAME#v}" \
+            --notes "Die Datei **ads-intelligence.html** herunterladen und doppelt anklicken. Mehr ist nicht zu tun. Am besten läuft das Tool in Chrome oder Edge.
+
+          Zum Kennenlernen gibt es im Tool einen Musterbericht mit erfundenen Zahlen und eine Anleitung."

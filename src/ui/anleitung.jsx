@@ -137,8 +137,8 @@ export const Anleitung = ({ base }) => (
               'Als Webseite',
               <>
                 Die{' '}
-                <a href="https://mrcjng.github.io/ads-intelligence/" style="font-weight: 600; text-underline-offset: 4px">
-                  Seite auf GitHub Pages
+                <a href="https://www.relaunch.org/ads-intelligence/" style="font-weight: 600; text-underline-offset: 4px">
+                  Seite auf relaunch.org
                 </a>{' '}
                 öffnen. Es muss nichts installiert werden, neue Fassungen sind sofort da.
               </>,
@@ -147,19 +147,20 @@ export const Anleitung = ({ base }) => (
             [
               'Vom eigenen Rechner',
               <>
-                Auf{' '}
-                <a href="https://github.com/mrcjng/ads-intelligence" style="font-weight: 600; text-underline-offset: 4px">
-                  GitHub
+                Die{' '}
+                <a
+                  href="https://github.com/mrcjng/ads-intelligence/releases/latest/download/ads-intelligence.html"
+                  style="font-weight: 600; text-underline-offset: 4px"
+                >
+                  Datei ads-intelligence.html
                 </a>{' '}
-                „Code“ und „Download ZIP“ wählen, entpacken und <strong>index.html</strong> doppelt anklicken. Das geht auch ohne Internet.
+                herunterladen und doppelt anklicken. Das geht auch ohne Internet.
               </>,
               'Rechner, auf denen fremde Seiten gesperrt sind',
             ],
             [
               'Auf dem eigenen Server',
-              <>
-                Die Datei <strong>index.html</strong> auf den Webspace oder ins Intranet legen. Eine Datenbank braucht es nicht.
-              </>,
+              <>Dieselbe Datei auf den Webspace oder ins Intranet legen. Eine Datenbank braucht es nicht.</>,
               'Teams, die alle dieselbe Fassung nutzen sollen',
             ],
           ]}

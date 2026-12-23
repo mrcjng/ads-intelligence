@@ -241,7 +241,7 @@ export const SeitenKopf = ({ on, own }) => (
   </header>
 );
 // Impressum und Datenschutz gelten nur für die Seite von relaunch.org, nicht für Kopien auf anderen Servern
-const EIGENE_SEITE = typeof location !== 'undefined' && /(^|\.)relaunch\.org$|^mrcjng\.github\.io$/.test(location.hostname);
+const EIGENE_SEITE = typeof location !== 'undefined' && /(^|\.)relaunch\.org$/.test(location.hostname);
 
 export const Fuss = () => (
   <footer style="background: #123A2F; color: #D3E2DB; padding: 28px clamp(16px, 5%, 64px) 32px; font-size: 15px">

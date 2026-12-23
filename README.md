@@ -18,13 +18,13 @@ Gedacht ist es für Marketplace Manager, die ihre Zahlen verstehen und erklären
 
 ## Starten
 
-Das ganze Tool ist eine einzige Datei: [`index.html`](index.html). Es gibt nichts zu installieren.
+Das ganze Tool ist eine einzige HTML-Datei. Es gibt nichts zu installieren.
 
 | Weg | So geht es |
 | --- | --- |
-| Im Browser | <https://mrcjng.github.io/ads-intelligence/> öffnen |
-| Vom eigenen Rechner | Oben „Code“ und „Download ZIP“ wählen, entpacken, `index.html` doppelt anklicken. Läuft auch ohne Internet |
-| Auf dem eigenen Server | `index.html` auf den Webspace oder ins Intranet legen. Eine Datenbank braucht es nicht |
+| Im Browser | <https://www.relaunch.org/ads-intelligence/> öffnen |
+| Vom eigenen Rechner | [`ads-intelligence.html`](https://github.com/mrcjng/ads-intelligence/releases/latest/download/ads-intelligence.html) herunterladen und doppelt anklicken. Läuft auch ohne Internet |
+| Auf dem eigenen Server | Dieselbe Datei auf den Webspace oder ins Intranet legen. Eine Datenbank braucht es nicht |
 
 Der Musterbericht zeigt alles mit den erfundenen Zahlen der erfundenen Marke Auerfeld. Wer das Einlesen üben möchte, ohne eigene Zahlen anzufassen, nimmt die Dateien aus [`beispiel/`](beispiel).
 
@@ -86,6 +86,8 @@ npm run build   # schreibt index.html neu
 | `beispiel/` | dieselben Zahlen als Berichtsdateien, erzeugt mit `npm run beispiel` |
 
 `index.html` ist das fertige Ergebnis und liegt bewusst mit im Repository, damit niemand etwas bauen muss.
+
+Ein neues Release entsteht von selbst, sobald ein Tag wie `v0.1.0` hochgeladen wird. Die Datei heißt dort immer `ads-intelligence.html`, damit der Download-Link gleich bleibt. Die Version steht in `package.json`.
 
 ## Lizenz
 

@@ -4,7 +4,7 @@
   "description": "Zeigt, was das Ergebnis auf Amazon bewegt hat: die eigene Werbung, Produkt und Bestand oder etwas von außen. Läuft im Browser.",
   "license": "MIT",
   "author": "Marco Jung <marco@relaunch.org> (https://www.relaunch.org)",
-  "homepage": "https://mrcjng.github.io/ads-intelligence/",
+  "homepage": "https://www.relaunch.org/ads-intelligence/",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/mrcjng/ads-intelligence.git"
