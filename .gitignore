@@ -1,0 +1,12 @@
+node_modules/
+.test/
+
+# Echte Zahlen gehören nicht ins Repository
+*.ads.json
+*.csv
+*.tsv
+*.txt
+*.xlsx
+!beispiel/*.csv
+!beispiel/*.txt
+!lizenzen/*.txt

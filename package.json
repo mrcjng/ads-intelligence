@@ -1,0 +1,30 @@
+{
+  "name": "ads-intelligence",
+  "version": "0.1.0",
+  "description": "Zeigt, was das Ergebnis auf Amazon bewegt hat: die eigene Werbung, Produkt und Bestand oder etwas von außen. Läuft im Browser.",
+  "license": "MIT",
+  "author": "Marco Jung <marco@relaunch.org> (https://www.relaunch.org)",
+  "homepage": "https://mrcjng.github.io/ads-intelligence/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mrcjng/ads-intelligence.git"
+  },
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "esbuild test/report.test.mjs --bundle --platform=node --format=esm --log-level=error --outfile=.test/report.mjs && node --test test/demo.test.mjs test/import.test.mjs .test/report.mjs",
+    "lint": "eslint src",
+    "beispiel": "node tools/beispiel.mjs"
+  },
+  "dependencies": {
+    "preact": "^11.3.0"
+  },
+  "devDependencies": {
+    "@fontsource-variable/national-park": "^5.3.1",
+    "@fontsource-variable/schibsted-grotesk": "^5.3.1",
+    "esbuild": "^0.28.2",
+    "eslint": "^10.17.0",
+    "prettier": "^3.10.3"
+  }
+}

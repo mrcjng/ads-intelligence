@@ -1,0 +1,18 @@
+﻿State,Campaign name,Country,Status code,Status,Type,Targeting,Portfolio name,Campaign bid strategy,Campaign start date,Campaign end date,Campaign budget amount (converted),Campaign budget amount,Cost type,Impressions,Clicks,Total cost,Purchases,Sales,ACOS,ROAS
+ENABLED,SP | Trinkflasche | Marke,Germany,CAMPAIGN_STATUS_ENABLED,Delivering,SP,MANUAL,Markenschutz,Dynamic bidding (down only),12/02/2024,,€25.00,€25.00,CPC,0,0,€0.00,0,€0.00,0,0
+ENABLED,SP | Trinkflasche | Generisch exakt,Germany,CAMPAIGN_STATUS_ENABLED,Delivering,SP,MANUAL,Kernsortiment,Dynamic bidding (down only),12/02/2024,,€80.00,€80.00,CPC,0,0,€0.00,0,€0.00,0,0
+ENABLED,SP | Trinkflasche | Auto,Germany,CAMPAIGN_STATUS_ENABLED,Delivering,SP,MANUAL,Kernsortiment,Dynamic bidding (down only),12/02/2024,,€25.00,€25.00,CPC,0,0,€0.00,0,€0.00,0,0
+ENABLED,SP | Trinkflasche | Generisch weit,Germany,CAMPAIGN_STATUS_ENABLED,Delivering,SP,MANUAL,Wachstum,Dynamic bidding (down only),01/09/2025,,€120.00,€120.00,CPC,0,0,€0.00,0,€0.00,0,0
+ENABLED,SBV | Trinkflasche | Schulstart,Germany,CAMPAIGN_STATUS_ENABLED,Delivering,SBV,MANUAL,Saison Schule,Dynamic bidding (down only),03/08/2026,,€25.00,€25.00,CPC,0,0,€0.00,0,€0.00,0,0
+ENABLED,SD | Trinkflasche | Retargeting,Germany,CAMPAIGN_STATUS_ENABLED,Delivering,SD,MANUAL,Wachstum,Dynamic bidding (down only),14/09/2026,,€25.00,€25.00,CPC,0,0,€0.00,0,€0.00,0,0
+ENABLED,SP | Brotdose | Marke,Germany,CAMPAIGN_STATUS_ENABLED,Delivering,SP,MANUAL,Markenschutz,Dynamic bidding (down only),12/02/2024,,€25.00,€25.00,CPC,0,0,€0.00,0,€0.00,0,0
+ENABLED,SP | Brotdose | Generisch exakt,Germany,CAMPAIGN_STATUS_ENABLED,Delivering,SP,MANUAL,Kernsortiment,Dynamic bidding (down only),12/02/2024,,€40.00,€40.00,CPC,0,0,€0.00,0,€0.00,0,0
+ENABLED,SP | Brotdose | Wortgruppe,Germany,CAMPAIGN_STATUS_ENABLED,Delivering,SP,MANUAL,Kernsortiment,Dynamic bidding (down only),20/01/2025,,€30.00,€30.00,CPC,0,0,€0.00,0,€0.00,0,0
+ENABLED,SB | Brotdose | Banner,Germany,CAMPAIGN_STATUS_ENABLED,Delivering,SB2,MANUAL,Saison Schule,Dynamic bidding (down only),11/05/2026,,€25.00,€25.00,CPC,0,0,€0.00,0,€0.00,0,0
+ENABLED,SP | Thermobecher | Marke,Germany,CAMPAIGN_STATUS_ENABLED,Delivering,SP,MANUAL,Markenschutz,Dynamic bidding (down only),03/03/2025,,€25.00,€25.00,CPC,0,0,€0.00,0,€0.00,0,0
+ENABLED,SP | Thermobecher | Generisch exakt,Germany,CAMPAIGN_STATUS_ENABLED,Delivering,SP,MANUAL,Kernsortiment,Dynamic bidding (down only),03/03/2025,,€45.00,€45.00,CPC,0,0,€0.00,0,€0.00,0,0
+ENABLED,SP | Thermobecher | Fremde ASINs,Germany,CAMPAIGN_STATUS_ENABLED,Delivering,SP,MANUAL,Wachstum,Dynamic bidding (down only),09/02/2026,,€25.00,€25.00,CPC,0,0,€0.00,0,€0.00,0,0
+ENABLED,SP | Rucksack | Marke,Germany,CAMPAIGN_STATUS_ENABLED,Delivering,SP,MANUAL,Markenschutz,Dynamic bidding (down only),02/06/2025,,€25.00,€25.00,CPC,0,0,€0.00,0,€0.00,0,0
+ENABLED,SP | Rucksack | Generisch exakt,Germany,CAMPAIGN_STATUS_ENABLED,Delivering,SP,MANUAL,Kernsortiment,Dynamic bidding (down only),02/06/2025,,€25.00,€25.00,CPC,0,0,€0.00,0,€0.00,0,0
+ENABLED,SP | Rucksack | Generisch weit,Germany,CAMPAIGN_STATUS_ENABLED,Delivering,SP,MANUAL,Wachstum,Dynamic bidding (down only),16/03/2026,,€40.00,€40.00,CPC,0,0,€0.00,0,€0.00,0,0
+ENABLED,SBV | Rucksack | Weihnachten,Germany,CAMPAIGN_STATUS_ENABLED,Delivering,SBV,MANUAL,Wachstum,Dynamic bidding (down only),26/10/2026,,€40.00,€40.00,CPC,0,0,€0.00,0,€0.00,0,0
